@@ -54,7 +54,7 @@ jobs:
         if: steps.montreal-time.outputs.run_now == 'true'
         uses: actions/setup-python@v7
         with:
-          python-version: "3.15.2"
+          python-version: "3.15.3"
           cache: "pip"
 
       - name: 📦 Install dependencies
