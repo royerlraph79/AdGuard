@@ -1,7 +1,7 @@
 ! Title: royerlraph79 AdGuard Blocklist
 ! Expires: 24 hours
-! Generated: 2026-12-12T20:07:13Z (Sat Dec 12 2026 03:07:13 PM EST)
-! Entries: 343532
+! Generated: 2026-12-12T20:18:37Z (Sat Dec 12 2026 03:18:37 PM EST)
+! Entries: 343554
 ! Fetch failures: 0
 ! Registrable collapsed: 0
 ! Subdomains pruned: 76977
@@ -34630,6 +34630,7 @@
 ||ants.land^$important
 ||ants.vn^$important
 ||antsomi.com^$important
+||antsyunboned.com^$important
 ||antventure.com^$important
 ||antvoice.com^$important
 ||antwort.hager.de^$important
@@ -35016,6 +35017,7 @@
 ||apfelzwerg.com^$important
 ||apfjzhkkbguoc.site^$important
 ||apfqoakmqrpqv.site^$important
+||apfsjhnfht.com^$important
 ||apfwuxficrfkr.website^$important
 ||apgghosd7j.cfd^$important
 ||apglinks.net^$important
@@ -48817,6 +48819,7 @@
 ||bizosama.com^$important
 ||bizpills.es^$important
 ||bizrate.com^$important
+||bizrymvwrurky.online^$important
 ||bizseasky.com^$important
 ||bizspace.co.uk^$important
 ||bizspring.net^$important
@@ -96018,6 +96021,7 @@
 ||egt091102205euc.click^$important
 ||egt091102207euc.click^$important
 ||egtpf.freshcleantees.com^$important
+||eguegbovignqw.site^$important
 ||eguswp0mj.com^$important
 ||egutbisobtaga.online^$important
 ||egutun8ssg.data.adobedc.net^$important
@@ -103230,6 +103234,7 @@
 ||ezvthdrknbfad.space^$important
 ||ezvxcro.casa^$important
 ||ezwknedlwdetk.online^$important
+||ezwqflpxgxktk.online^$important
 ||ezxkarybihqoo.space^$important
 ||ezycsflow.com^$important
 ||ezygwbeelptbx.site^$important
@@ -107737,6 +107742,7 @@
 ||fjwwk7etvy.data.adobedc.net^$important
 ||fjxadi.maxi-pieces-50.fr^$important
 ||fjxcgyfkyktoj.space^$important
+||fjxpbtejnqvlr.site^$important
 ||fjypjaujkuwkd.space^$important
 ||fjyzthyo6b.data.adobedc.net^$important
 ||fjznbiytdwazp.site^$important
@@ -109082,6 +109088,7 @@
 ||footx-shop.fr^$important
 ||fooyc.com^$important
 ||fopduzolpqdue.space^$important
+||fopkit.com^$important
 ||foplingstikine.cfd^$important
 ||foppedsnickgreenuk.cfd^$important
 ||fopperyrynds.com^$important
@@ -112414,6 +112421,7 @@
 ||fxyqclltmwpbb.site^$important
 ||fxyvcz.thecompanystore.com^$important
 ||fxzbgdweisumj.online^$important
+||fxzvyobwmopay.space^$important
 ||fxzwuhag.com^$important
 ||fy1vifdn5.com^$important
 ||fyadenmac.org^$important
@@ -134255,6 +134263,7 @@
 ||hqxvhbntctxha.space^$important
 ||hqygtrbnpmbqs.site^$important
 ||hqyygsvapzwnv.site^$important
+||hqzrswhulbiue.site^$important
 ||hr-ad-lgsmartad-com.aws-prd.net^$important
 ||hr-communication.com^$important
 ||hr-info-lgsmartad-com.aws-prd.net^$important
@@ -136312,6 +136321,7 @@
 ||iaicbvqsvsssl.space^$important
 ||iaigiri.com^$important
 ||iaijm.mysheetsrock.com^$important
+||iairgbktqocot.site^$important
 ||iajekzqrmxhwv.space^$important
 ||iajlxlnkkocav.space^$important
 ||iakcjo.cardinalofcanada.com^$important
@@ -137392,6 +137402,7 @@
 ||ifexcapital.com^$important
 ||iffalh.y-aoyama.jp^$important
 ||iffkhsuxcxnjv.online^$important
+||ifgjpvwaqyvof.online^$important
 ||ifgvv.pondfountaindepot.com^$important
 ||ifhjtsk.digital^$important
 ||ifhnzeobvtakt.online^$important
@@ -157205,6 +157216,7 @@
 ||leonecowbanemaney.qpon^$important
 ||leoneseclaudia.cyou^$important
 ||leonesuncinctsushi.qpon^$important
+||leonidespialscoakum.cfd^$important
 ||leonmedicalcenters-coronavirus.com^$important
 ||leonnwztxcdcj.site^$important
 ||leonodikeu9sj10.com^$important
@@ -207165,6 +207177,7 @@
 ||osdb.link^$important
 ||osdknw.com^$important
 ||osdkupdatenw.com^$important
+||osdrupszocu.in^$important
 ||osdvmhchowlvm.website^$important
 ||osef.co.il^$important
 ||oselaziffs.cyou^$important
@@ -207980,6 +207993,7 @@
 ||ovaringhazistryptic.cyou^$important
 ||ovarinheat.cyou^$important
 ||ovatelydashed.cyou^$important
+||ovatelyfatimid.com^$important
 ||ovb.es^$important
 ||ovbunoemrssaj.site^$important
 ||ovbwlomqinzsm.site^$important
@@ -208189,6 +208203,7 @@
 ||owlthegoodies.com^$important
 ||owltin.com^$important
 ||owltrack.com^$important
+||owltulip.com^$important
 ||owlunimmvn.com^$important
 ||owlycuffingasmen.cyou^$important
 ||owmgwqdbyv.com^$important
@@ -208546,6 +208561,7 @@
 ||ozonizeardish.cfd^$important
 ||ozoodywxvkwyx.site^$important
 ||ozoori-ss.shopperzelo.com^$important
+||ozotypealisp.com^$important
 ||ozovj.thelighttherapyinstitute.com^$important
 ||ozpcyftgmeetf.website^$important
 ||ozpdlnlotsejl.website^$important
@@ -217832,6 +217848,7 @@
 ||poneytinosa.rest^$important
 ||pongorawness.qpon^$important
 ||pongoresume.com^$important
+||ponicabysenchuse.cfd^$important
 ||ponierpeewees.digital^$important
 ||ponitrsudizaq.online^$important
 ||ponizajace-zdjecia.v07.pl^$important
@@ -298689,6 +298706,7 @@
 ||tgcsthai.com^$important
 ||tgcxtq.eveniahotels.com^$important
 ||tgdlqeqpbh.com^$important
+||tgdnyxtzrxihk.site^$important
 ||tgel2ebtx.ru^$important
 ||tget.me^$important
 ||tgfkhk.tire-hood.com^$important
@@ -329897,6 +329915,7 @@
 ||wihclicks.com^$important
 ||wihejz.nolleys-mall.jp^$important
 ||wihiwv.repetto.jp^$important
+||wihnisxcymhow.space^$important
 ||wihwzfypz.com^$important
 ||wii446mffph6bonmcw.cfd^$important
 ||wiiadomoscizkrajuu.live^$important
@@ -330778,6 +330797,7 @@
 ||wlmqenhokeeqj.site^$important
 ||wlmwkz.adrop.sk^$important
 ||wlnaukfq.com^$important
+||wlnkfiwbltnqq.website^$important
 ||wlntzdjktaskn.website^$important
 ||wlnvzw.stanley-pmi.com^$important
 ||wloalafswtvlk.site^$important
@@ -334230,6 +334250,7 @@
 ||xiphiuselflock.com^$important
 ||xipteq.com^$important
 ||xiqhsgtnqcbzy.online^$important
+||xiqidkqtffeqg.online^$important
 ||xiqitccflxcgq.online^$important
 ||xiqrciamgw.com^$important
 ||xiqtuegppgjra.website^$important
@@ -338425,6 +338446,7 @@
 ||yknqgkiumy.com^$important
 ||yko.yogakledingonline.nl^$important
 ||ykokfoyc1v.v6fxgcjj6wk58ftiytm.cyou^$important
+||ykokhchmnjaao.website^$important
 ||ykowel.muscat.pl^$important
 ||ykoza.com^$important
 ||ykozvjybzuctr.website^$important
